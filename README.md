@@ -42,6 +42,8 @@ These signals are used to control the up/down counter.
 | `b` | Second sensor input |
 | `car_enter` | Vehicle entry detection signal |
 | `car_exit` | Vehicle exit detection signal |
+<img width="1427" height="911" alt="image" src="https://github.com/user-attachments/assets/3415b31d-1964-44f2-a870-b7bb4808b015" />
+
 
 ### Vehicle Entering Sequence
 
