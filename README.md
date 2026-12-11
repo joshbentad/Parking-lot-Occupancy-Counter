@@ -187,7 +187,8 @@ The expected functionality includes:
 - Preventing multiple counts for a single vehicle.
 - Resetting the occupancy counter to zero.
 
-*Insert occupancy counter testbench simulation screenshot here.*
+<img width="476" height="233" alt="image" src="https://github.com/user-attachments/assets/746bbc0b-d70e-4a89-944b-05d79b463ebe" />
+
 
 ### Complete System Simulation
 
